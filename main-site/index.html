@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5faef">
+
+    <title>MEVA MIX | Premium Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="container nav">
+
+        <a href="#home" class="logo">
+            <img src="images/logo.png" alt="MEVA MIX">
+        </a>
+
+        <nav class="menu" id="menu">
+            <a href="#home">Boş sahifa</a>
+            <a href="#categories">Kategoriyalar</a>
+            <a href="#products">Mahsulotlar</a>
+            <a href="#about">Biz haqimizda</a>
+            <a href="#contact">Aloqa</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <button class="search-btn" id="searchToggle">⌕</button>
+
+            <button class="cart-btn" id="cartBtn">
+                🛒
+                <span>Savat</span>
+                <b id="cartCount">0</b>
+            </button>
+
+            <button class="mobile-menu" id="mobileMenu">☰</button>
+
+        </div>
+    </div>
+</header>
+
+<!-- SEARCH -->
+<div class="search-box" id="searchBox">
+    <input type="text" id="searchInput" placeholder="Mahsulot qidiriş...">
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="container hero-content">
+
+        <div class="hero-text">
+
+            <span class="tag">🍃 MEVA MIX PREMIUM SHOP</span>
+
+            <h1>
+                Tabiatning eng
+                <span>mazali</span>
+                ne'matlari!
+            </h1>
+
+            <p>
+                Eng sara mevalar, Şirinliklar va içimliklar.
+                Sevimli mahsulotlaringizni MEVA MIX dan toping!
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#products" class="primary-btn">
+                    Xarid qiliş →
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    Batafsil
+                </a>
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+                    <strong>100%</strong>
+                    <small>Sifat</small>
+                </div>
+
+                <div>
+                    <strong>7+</strong>
+                    <small>Mevalar</small>
+                </div>
+
+                <div>
+                    <strong>24/7</strong>
+                    <small>Buyurtma</small>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="hero-image">
+
+            <div class="hero-circle"></div>
+
+            <img src="images/about.png.jpg" alt="Meva Mix">
+
+            <div class="floating-card">
+                <span>🍓</span>
+              
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories container" id="categories">
+
+    <div class="section-heading">
+        <span>BIZNING TANLOV</span>
+        <h2>Kategoriyalar</h2>
+        <p>Özingiz yoqtirgan kategoriyani tanlang</p>
+    </div>
+
+    <div class="category-list">
+
+        <button class="category active" data-category="all">
+            Hammasi
+        </button>
+
+        <button class="category" data-category="fruits">
+            🍎 Mevalar
+        </button>
+
+        <button class="category" data-category="sweets">
+            🍫 Şirinliklar
+        </button>
+
+        <button class="category" data-category="drinks">
+            🥤 Içimliklar
+        </button>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTS -->
+<section class="products container" id="products">
+
+    <div class="section-heading">
+        <span>MEVA MIX SHOP</span>
+        <h2>Bizning mahsulotlar</h2>
+        <p>Eng sara mahsulotlar siz uçun</p>
+    </div>
+
+    <div class="product-tools">
+        <input
+            type="text"
+            id="productSearch"
+            placeholder="🔍 Mahsulot nomini yozing..."
+        >
+
+        <select id="sortProducts">
+            <option value="default">Saralaş</option>
+            <option value="low">Arzondan qimmatga</option>
+            <option value="high">Qimmatdan arzonga</option>
+        </select>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+</section>
+
+<!-- PROMO BANNER -->
+<section class="promo container">
+
+    <div class="promo-content">
+        <span>MEVA MIX</span>
+        <h2>Har bir luqmada yangi ta'm!</h2>
+        <p>Sifatli mahsulotlar — ajoyib kayfiyat!</p>
+        <a href="#products" class="primary-btn">Xarid qiliş →</a>
+    </div>
+
+    <div class="promo-fruits">
+        <img src="images/about.png.jpg" alt="Meva Mix">
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <div class="container about-content">
+
+        <div class="about-text">
+
+            <span class="tag">BIZ HAQIMIZDA</span>
+
+            <h2>MEVA MIX — sifat va mazali ta'm!</h2>
+
+            <p>
+                Biz sizga eng sara mevalar, şirinliklar
+                va içimliklarni taklif qilamiz.
+                Sifat biz uçun birinçi örinda!
+            </p>
+
+            <a href="#products" class="primary-btn">
+                Mahsulotlarni köriş →
+            </a>
+
+        </div>
+
+       <div class="about-icon">
+    <img src="images/about.png.jpg" alt="MEVA MIX">
+       </div> 
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact container" id="contact">
+
+    <div class="section-heading">
+        <span>BIZ BILAN BOĞLANING</span>
+        <h2>Aloqa</h2>
+    </div>
+
+    <div class="contact-card">
+
+        <span>📞</span>
+
+        <div>
+            <b>Telefon raqam</b>
+            <p>+998 90 962 74 74</p>
+        </div>
+
+        <a href="tel:+998909627474" class="call-btn">
+            Qönğiroq
+        </a>
+
+    </div>
+
+</section>
+
+<!-- CART -->
+<div class="cart-overlay" id="cartOverlay">
+
+    <div class="cart-panel">
+
+        <div class="cart-header">
+            <h2>🛒 Savatça</h2>
+            <button id="closeCart">✕</button>
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-footer">
+
+            <h3>
+                Jami:
+                <span id="cartTotal">0 söm</span>
+            </h3>
+
+            <button id="checkoutBtn" class="primary-btn">
+                Buyurtma beriş →
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- CHECKOUT -->
+<div class="checkout-overlay" id="checkoutOverlay">
+
+    <div class="checkout-box">
+
+        <div class="checkout-header">
+            <h2>Buyurtma beriş</h2>
+            <button id="closeCheckout">✕</button>
+        </div>
+
+        <form id="checkoutForm">
+
+            <input type="text" id="customerName" placeholder="Ismingiz" required>
+
+            <input type="tel" id="customerPhone" placeholder="Telefon raqamingiz" required>
+
+            <textarea id="customerAddress" placeholder="Manzilingiz"></textarea>
+
+            <label>Yetkazib beriş turi</label>
+
+            <select id="deliveryType">
+                <option value="delivery">Dostavka</option>
+                <option value="pickup">Borib oliş</option>
+            </select>
+
+            <label>Tölov turi</label>
+
+            <select id="paymentType">
+                <option value="cash">Naqd pul</option>
+                <option value="card">Kartaga ötkaziş</option>
+            </select>
+
+            <button type="submit" class="primary-btn">
+                Buyurtmani tasdiqlaş
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="container">
+
+        <h2>MEVA MIX 🍓</h2>
+
+        <p>Fresh products. Happy life.</p>
+
+        <div class="footer-links">
+            <a href="#home">Boş sahifa</a>
+            <a href="#products">Mahsulotlar</a>
+            <a href="#contact">Aloqa</a>
+        </div>
+
+        <small>© 2026 MEVA MIX. Barça huquqlar himoyalangan.</small>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
